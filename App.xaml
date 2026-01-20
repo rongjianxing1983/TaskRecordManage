@@ -1,0 +1,11 @@
+<Application x:Class="任务记录管理.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <local:NullToVisibilityConverter x:Key="NullToVisibilityConverter" xmlns:local="clr-namespace:任务记录管理"/>
+            <local:NotNullToVisibilityConverter x:Key="NotNullToVisibilityConverter" xmlns:local="clr-namespace:任务记录管理"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
